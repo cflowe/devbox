@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.17.3/.schema/devbox.schema.json",
+  "name": "development",
+  "packages": [
+    "path:.#terragrunt-pr6611-3b9eb76",
+    "jujutsu@0.44.0",
+    "mise@2026.7.17",
+    "yamllint@1.37.1",
+    "direnv@2.37.1"
+  ],
+  "shell": {
+    "init_hook": [
+      "echo \"$(date -u -Iseconds): development: init_hook Started.\"",
+      "source scripts/start.sh",
+      "echo \"$(date -u -Iseconds): development: init_hook Complete.\"",
+      "#"
+    ],
+    "scripts": {
+      "test": [
+        "true"
+      ]
+    }
+  }
+}
