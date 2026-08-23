@@ -1,6 +1,44 @@
 {
   "lockfile_version": "1",
   "packages": {
+    "aws-sso-cli@2.3.2": {
+      "last_modified": "2026-08-01T16:34:20Z",
+      "resolved": "github:NixOS/nixpkgs/a5cbcfe954791221bfffe2307f7d1a1bf61a871e#aws-sso-cli",
+      "source": "devbox-search",
+      "version": "2.3.2",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/3d0v8ddsvy1f1n2gabq4la65qhijl0ic-aws-sso-cli-2.3.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/3d0v8ddsvy1f1n2gabq4la65qhijl0ic-aws-sso-cli-2.3.2"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/8dv972cwwklc94v17ss99ml77k4n9w9i-aws-sso-cli-2.3.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/8dv972cwwklc94v17ss99ml77k4n9w9i-aws-sso-cli-2.3.2"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/fh1imrwnh06c992qgf2g8d6yrr149vww-aws-sso-cli-2.3.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/fh1imrwnh06c992qgf2g8d6yrr149vww-aws-sso-cli-2.3.2"
+        }
+      }
+    },
     "direnv@2.37.1": {
       "last_modified": "2026-08-01T16:34:20Z",
       "resolved": "github:NixOS/nixpkgs/a5cbcfe954791221bfffe2307f7d1a1bf61a871e#direnv",
@@ -46,6 +84,59 @@
             }
           ],
           "store_path": "/nix/store/zswmbrjs4a61js6sfbnaad8pg7ds01if-direnv-2.37.1"
+        }
+      }
+    },
+    "fzf@0.74.3": {
+      "last_modified": "2026-08-17T10:51:46Z",
+      "resolved": "github:NixOS/nixpkgs/f4b6996c4e8b9ee06ce147ec344c885f51071b14#fzf",
+      "source": "devbox-search",
+      "version": "0.74.3",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/chq54jjs4crxl8xdw4zfvrdigfdvnq14-fzf-0.74.3",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/vm4pc3682xydhwxy6rknydcyy9q8q2xb-fzf-0.74.3-man",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/chq54jjs4crxl8xdw4zfvrdigfdvnq14-fzf-0.74.3"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/fymv8jykxl7dpk8dk15jnw15rcxk1vrr-fzf-0.74.3",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/h562j1zmgad27f048lcfk8pc9sbivrak-fzf-0.74.3-man",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/fymv8jykxl7dpk8dk15jnw15rcxk1vrr-fzf-0.74.3"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4y9xb3rja954c7kz7z6dm35l5kqi2siv-fzf-0.74.3",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/36d39aw4nwagjvw713gcbqw4idw6mcqj-fzf-0.74.3-man",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4y9xb3rja954c7kz7z6dm35l5kqi2siv-fzf-0.74.3"
         }
       }
     },
